@@ -832,7 +832,7 @@
           <div class="lab">📈 EXP gained</div>
           <div class="val" id="gained">0%</div>
           <div class="sub" id="startExp">Started at: --</div>
-          <div class="sub"><span id="lvls">0</span> level-ups · <span id="deaths">0</span> deaths</div>
+          <div class="sub"><span id="lvls">0</span> level-ups · <span id="deaths">0</span> deaths<span id="lostTxt"></span></div>
         </div>
         <div class="card c-net">
           <div class="lab">💰 Net profit</div>
@@ -1073,6 +1073,7 @@
           total: 0,
           lvls: 0,
           deaths: 0,
+          lost: 0,
           cand: null,
           candN: 0,
           mStart: null,
@@ -1217,6 +1218,15 @@
             best = a;
         return best;
       }
+      // EXP that went down (a death, or a wrong higher reading being corrected) comes off the totals
+      function takeBack(loss, abs) {
+        if (!(loss > 0)) return;
+        let x = abs && S.lastAbs && abs < S.lastAbs ? abs - S.lastAbs : S.reqEst ? (-loss / 100) * S.reqEst : 0;
+        S.total -= loss;
+        S.expGain += x;
+        S.lost += loss;
+        S.events.push({ t: Date.now(), g: -loss, x });
+      }
       function feed(pct, manual, abs) {
         if (!S.running) return;
         // readings that come far apart (the page was slowed down) can not be confirmed twice before the EXP moves again
@@ -1282,8 +1292,12 @@
           // a big change (level-up, death, misread) must stay on screen for several readings.
           // A slow, small step up where the EXP number rose too is trusted after one reading.
           const need = jump > 5 ? 6 : slow && abs && S.lastAbs && abs > S.lastAbs && pct > S.last ? 1 : OCR_CONFIRM;
-          if (S.cand !== null && Math.abs(S.cand - pct) < 0.005) S.candN++;
-          else {
+          const same = S.cand !== null && Math.abs(S.cand - pct) < 0.005,
+            rising = need > OCR_CONFIRM && S.cand !== null && pct > S.cand && pct - S.cand < 1;
+          if (same || rising) {
+            S.candN++;
+            S.cand = pct;
+          } else {
             S.cand = pct;
             S.candN = 1;
           }
@@ -1303,6 +1317,15 @@
             return;
           }
           if (S.last > 70 && pct < 30) {
+            if (!manual && pct >= 10) {
+              const alt = parseFloat(pct.toFixed(2).slice(1)); // drop the first digit: 20.00 -> 0.00
+              if (alt >= 0 && alt < 10) pct = alt;
+              else {
+                S.cand = null;
+                S.candN = 0;
+                return;
+              }
+            }
             gain = 100 - S.last + pct;
             S.lvls++;
             lvlUp = true;
@@ -1313,6 +1336,7 @@
           } // a real death never costs this much: it is a misread
           else {
             S.deaths++;
+            takeBack(S.last - pct, abs);
           } // EXP dropped without a level-up
         }
         let x = 0; // the same gain in real EXP
@@ -1499,6 +1523,7 @@
         $("startMesos").textContent = "Started with: " + (S.mStart === null ? "--" : S.mStart.toLocaleString());
         $("lvls").textContent = S.lvls;
         $("deaths").textContent = S.deaths;
+        $("lostTxt").textContent = S.lost > 0.005 ? " (lost " + S.lost.toFixed(2) + "%)" : "";
         $("rateUnit").textContent = reqExp() ? "EXP / hour" : "% / hour";
         setNum("lastRead", S.last, fPct);
         const cur = S.last === null ? 0 : S.last;
@@ -1943,8 +1968,8 @@
       const POP_CSS = `
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{background:linear-gradient(#bfe6ff,#e9f6ff);font:15px/1.3 "Fredoka","Trebuchet MS",sans-serif;color:#2b1a12;padding:8px}
-.card{background:#fff7e8;border:3px solid #d9b46a;border-radius:14px;box-shadow:0 3px 0 rgba(0,0,0,.18);padding:8px 10px;height:100%;display:flex;flex-direction:column;gap:6px}
+body{background:linear-gradient(#bfe6ff,#e9f6ff);font:15px/1.3 "Fredoka","Trebuchet MS",sans-serif;color:#2b1a12;padding:5px}
+.card{background:#fff7e8;border:3px solid #d9b46a;border-radius:14px;box-shadow:0 3px 0 rgba(0,0,0,.18);padding:6px 9px;height:100%;display:flex;flex-direction:column;gap:4px;overflow:auto}
 .top{display:flex;align-items:center;gap:7px;font-weight:700}
 .dot{width:11px;height:11px;border-radius:50%;background:#7f95b0;flex:none}
 .dot.live{background:#4ade5a;box-shadow:0 0 0 3px rgba(74,222,90,.3)}.dot.paused{background:#d9a21b}
@@ -1952,12 +1977,12 @@ body{background:linear-gradient(#bfe6ff,#e9f6ff);font:15px/1.3 "Fredoka","Trebuc
 .bar{position:relative;height:18px;border-radius:9px;background:#544a5e;border:2px solid #2b1a12;overflow:hidden}
 .fill{position:absolute;inset:0 auto 0 0;background:linear-gradient(#a6e34a,#5fb31f);width:0;transition:width .6s}
 .bar span{position:absolute;inset:0;text-align:center;color:#fff;font:700 12px/14px "Fredoka",sans-serif;text-shadow:0 1px 2px #000}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
 .l{font:600 10px "Fredoka",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#7d6552}
-.v{font:700 19px "Fredoka",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v{font:700 17px/1.15 "Fredoka",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .v small{font:500 11px "Fredoka",sans-serif;color:#7d6552}
 .btns{display:flex;gap:6px;margin-top:auto}
-button{flex:1;font:600 13px "Fredoka",sans-serif;color:#fff;border:2px solid rgba(0,0,0,.28);border-radius:999px;padding:5px 8px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+button{flex:1;font:600 13px "Fredoka",sans-serif;color:#fff;border:2px solid rgba(0,0,0,.28);border-radius:999px;padding:3px 8px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.25)}
 #pPause{background:#d9a21b}#pStop{background:#d0443a}
 button:active{transform:translateY(1px)}
 [hidden]{display:none!important}
@@ -1966,8 +1991,9 @@ button:active{transform:translateY(1px)}
 .alert button{flex:none;background:#d9a21b;padding:2px 10px;font-size:12px}
 .inv{border-radius:10px;padding:4px 9px;font:600 12px "Fredoka",sans-serif}
 .inv.remind{background:#ffd75e;color:#4a3000}.inv.got{background:#e3f6dc;color:#1f6b1f}
-.invst{font:600 11px "Fredoka",sans-serif;color:#7d6552;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.invst.open{color:#2f9e2f}.invst.unset{color:#d0443a}
+.invst{display:flex;justify-content:space-between;gap:8px;font:600 11px "Fredoka",sans-serif;color:#7d6552;white-space:nowrap}
+.invst b{color:#2b1a12;font-weight:700;font-variant-numeric:tabular-nums}
+.invst.open #pInvTxt{color:#2f9e2f}.invst.unset #pInvTxt{color:#d0443a}
 .note{background:#e3f6dc;color:#1f6b1f;border-radius:10px;padding:4px 9px;font:600 12px "Fredoka",sans-serif}
 .ask{background:#fff;border:2px solid #2f9e2f;border-radius:10px;padding:6px 8px;font:500 13px "Fredoka",sans-serif;display:flex;flex-direction:column;gap:5px}
 .ask input{width:60px;font:600 13px "Fredoka",sans-serif;border:2px solid #d9b46a;border-radius:8px;padding:2px 6px}
@@ -1991,7 +2017,7 @@ button:active{transform:translateY(1px)}
     <div><div class="l">Net mesos</div><div class="v" id="pNetv">--</div></div>
     <div><div class="l">Mesos / hour</div><div class="v" id="pMph">--</div></div>
   </div>
-  <div class="invst" id="pInvSt" hidden></div>
+  <div class="invst" id="pInvSt" hidden><span>Mesos <b id="pMesos">--</b></span><span id="pInvTxt"></span></div>
   <div class="btns"><button id="pPause">Start</button><button id="pStop">Stop &amp; save</button></div>
 </div>`;
       const POP_MAP = { pPct: "gtext", pRate: "rate", pNext: "tToLevel", pNetv: "pNet", pMph: "pRate" }; // pop-out field -> main tracker number
@@ -2072,9 +2098,16 @@ button:active{transform:translateY(1px)}
           g("pInv").className = "inv " + (inv.classList.contains("remind") ? "remind" : "got");
           // what the tracker thinks about the inventory, with how long ago mesos was read
           const ist = invState(),
-            istTxt = $("mAge").textContent;
-          g("pInvSt").hidden = !ist;
-          if (g("pInvSt").textContent !== istTxt) g("pInvSt").textContent = istTxt;
+            mesosTxt = S.mNow === null ? "--" : S.mNow.toLocaleString(),
+            istTxt =
+              ist === "unset"
+                ? "🎒 redraw green box"
+                : ist
+                  ? "🎒 " + ist + (invScore !== null ? " " + invScore + "%" : "") + (mesoOk ? " · " + ago(mesoOk) : "")
+                  : "";
+          g("pInvSt").hidden = !ist && S.mNow === null;
+          if (g("pMesos").textContent !== mesosTxt) g("pMesos").textContent = mesosTxt;
+          if (g("pInvTxt").textContent !== istTxt) g("pInvTxt").textContent = istTxt;
           g("pInvSt").className = "invst " + (ist || "");
           const noteOn = !!lastFix && Date.now() - lastFix.t < 30000;
           g("pNote").hidden = !noteOn;
@@ -2094,9 +2127,15 @@ button:active{transform:translateY(1px)}
         }
         try {
           if ("documentPictureInPicture" in window) {
-            pop = await documentPictureInPicture.requestWindow({ width: 300, height: 310 });
+            const firstNewSize = store.get("popSize", 0) !== 2;
+            pop = await documentPictureInPicture.requestWindow({
+              width: 300,
+              height: 245,
+              preferInitialWindowPlacement: firstNewSize,
+            });
+            store.set("popSize", 2);
           } else {
-            pop = window.open("", "grindPop", "width=300,height=330");
+            pop = window.open("", "grindPop", "width=300,height=265");
             if (!pop) {
               $("log").textContent =
                 "The browser blocked the pop-out window. Allow pop-ups for this page and try again.";
@@ -2260,7 +2299,8 @@ button:active{transform:translateY(1px)}
         if (pct > S.last || levelUp) {
           feed(pct, true, abs); // a rise is EXP you really gained while it was stuck; a level-up is counted as one
         } else {
-          S.last = pct; // lower without a level-up: take the screen value, count nothing
+          takeBack(S.last - pct, abs); // lower without a level-up: the higher value was wrong, take its gain back
+          S.last = pct;
           if (abs) S.lastAbs = abs;
           S.goodT = Date.now();
         }
@@ -3468,6 +3508,25 @@ button:active{transform:translateY(1px)}
       }
       const INV_LIMIT = 60; // this % or more of the frame matching counts as "open"
       let closedRun = 0; // "closed" checks in a row: one odd check (mouse, animation) must not flip it
+      let probeTick = 0,
+        probeVal = null,
+        probeN = 0;
+      // The picture check can be wrong, so while "closed" we still peek at the box. A number written like 2,211,186
+      // and close to your current mesos is your inventory: damage numbers and map details do not look like that.
+      function looksLikeMesos(num, val) {
+        if (!/^\d{1,3}(?:[,.]\d{3})+$/.test(num)) return false;
+        return S.mNow === null || Math.abs(val - S.mNow) <= Math.max(20000, S.mNow * 0.1);
+      }
+      function showInvClosed() {
+        $("pRead").textContent =
+          "Inventory closed (match " +
+          invScore +
+          "%, open from " +
+          INV_LIMIT +
+          "%). Mesos " +
+          (mesoOk ? "updated " + ago(mesoOk) : "not read yet") +
+          ".";
+      }
       let invScore = null;
       // what the tracker thinks about the inventory: null (no mesos box), "unset" (no saved picture), "open" or "closed"
       const invState = () => (!roi2 ? null : !invPic() ? "unset" : invClosed ? "closed" : "open");
@@ -3598,15 +3657,10 @@ button:active{transform:translateY(1px)}
           }
           closedRun = roi2 && !invOpen() ? closedRun + 1 : 0;
           invClosed = closedRun >= 3;
-          if (invClosed) {
-            $("pRead").textContent =
-              "Inventory closed (match " +
-              invScore +
-              "%, open from " +
-              INV_LIMIT +
-              "%). Mesos " +
-              (mesoOk ? "updated " + ago(mesoOk) : "not read yet") +
-              ".";
+          if (!invClosed) probeN = 0;
+          // while closed, peek every third scan, or every scan once a good number showed up
+          if (invClosed && probeN === 0 && ++probeTick % 3 !== 0) {
+            showInvClosed();
           } else if (roi2) {
             await w.setParameters({ tessedit_char_whitelist: MESO_CHARS });
             $("roi2Label").hidden = false;
@@ -3623,7 +3677,28 @@ button:active{transform:translateY(1px)}
               num = findNum(mesoSeen);
               if (num) break;
             }
-            if (!num) {
+            let useNum = !!num;
+            if (invClosed) {
+              const val = num ? parseInt(num.replace(/\D/g, ""), 10) : null;
+              if (num && looksLikeMesos(num, val)) {
+                probeN = probeVal === val ? probeN + 1 : 1;
+                probeVal = val;
+              } else probeN = 0;
+              if (probeN >= 3) {
+                // the same real number 3 times: the inventory is open, so refresh the saved picture
+                saveInvPic();
+                closedRun = 0;
+                invClosed = false;
+                invScore = 100;
+                probeN = 0;
+              } else {
+                useNum = false;
+                showInvClosed();
+              }
+            }
+            if (invClosed) {
+              // nothing to use yet
+            } else if (!useNum) {
               mesoFails++;
               $("pRead").innerHTML =
                 '<span class="warn">No number found in the green box. Reader saw "' +
