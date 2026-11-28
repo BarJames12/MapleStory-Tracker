@@ -109,6 +109,19 @@
         text-shadow: 0 3px 0 rgba(15, 60, 130, 0.5);
         letter-spacing: 0.3px;
       }
+      .ver {
+        margin-left: auto;
+        align-self: flex-start;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+        text-shadow: 0 1px 0 rgba(10, 50, 110, 0.45);
+      }
       .brand p {
         margin: 3px 0 0;
         font-size: 13px;
@@ -410,6 +423,14 @@
         content: "  \2713";
         color: var(--gain);
       }
+      .opt.own .on {
+        font-style: italic;
+      }
+      td.ends {
+        white-space: pre-line;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.3;
+      }
       .combo-empty {
         padding: 14px 12px;
         color: var(--mut);
@@ -595,6 +616,27 @@
         font-size: 13px;
         color: var(--mut);
       }
+      .seg {
+        display: inline-flex;
+        border: 1px solid #d9b46a;
+        border-radius: 999px;
+        overflow: hidden;
+        vertical-align: 1px;
+      }
+      .seg button {
+        border: 0;
+        background: transparent;
+        padding: 0 7px;
+        font: 600 11px/1.6 "Fredoka", sans-serif;
+        color: var(--mut);
+        cursor: pointer;
+        box-shadow: none;
+        min-height: 0;
+      }
+      .seg button.on {
+        background: #e8742a;
+        color: #fff;
+      }
       .c-exp {
         --c: #6cc424;
       }
@@ -722,6 +764,7 @@
           <h1>My Grind Tracker</h1>
           <p>MapleStory Classic · your grinding stats, private to this PC</p>
         </div>
+        <span class="ver" title="Tracker version">v1.3</span>
       </header>
 
       <div class="statusrow">
@@ -814,13 +857,13 @@
         <div class="card c-exp">
           <div class="lab">⚡ EXP / hour</div>
           <div class="val"><span id="rate">--</span> <small id="rateUnit">% / hour</small></div>
-          <div class="sub">Last 5 minutes: <span id="rate5v">--</span></div>
+          <div class="sub">Last <span class="seg"><button type="button" data-win="5">5</button><button type="button" data-win="15">15</button></span> min: <span id="rate5v">--</span></div>
           <div class="sub" id="rateLv"></div>
         </div>
         <div class="card c-mesos">
           <div class="lab">🪙 Mesos profit / hour</div>
           <div class="val"><span id="pRate">--</span></div>
-          <div class="sub">Last 5 min: <span id="pLast5">--</span> / hour</div>
+          <div class="sub">Last <span class="winTxt">5</span> min: <span id="pLast5">--</span> / hour</div>
           <div class="sub" id="pMoney"></div>
         </div>
         <div class="card c-level">
@@ -853,7 +896,7 @@
         <div class="body">
           <canvas id="liveChart" class="chart" aria-label="EXP per hour and net mesos over this session"></canvas>
           <div class="mut">
-            <span style="color: #e8742a">&#9632;</span> EXP / hour (last 5 minutes) &nbsp;
+            <span style="color: #e8742a">&#9632;</span> EXP / hour (last <span class="winTxt">5</span> minutes) &nbsp;
             <span style="color: #2f9e2f">&#9632;</span> net mesos. Fills in after about 30 seconds of tracking.
           </div>
         </div>
@@ -1005,7 +1048,8 @@
                 <th>Spot</th>
                 <th>Date</th>
                 <th>Time</th>
-                <th>Started</th>
+                <th>EXP start → end</th>
+                <th>Mesos start → end</th>
                 <th>Gained</th>
                 <th>Per hour</th>
                 <th>Profit / hour</th>
@@ -1540,15 +1584,22 @@
           setNum("tToLevel", null, fTime);
         }
         const now = Date.now(),
-          win = Math.min(ms, 300000);
-        const g5 = S.events
-          .filter((e) => now - e.t <= 300000)
-          .reduce((a, e) => a + (norm ? (e.x / S.reqEst) * 100 : e.g), 0);
-        const r5 = win > 20000 && g5 > 0 ? perHour(g5, win) : null;
-        setNum("rate5v", r5, fRate5);
+          winMs = rateWin() * 60000,
+          win = Math.min(ms, winMs);
+        // EXP per hour over the last few minutes (both windows are kept, so the graph can switch at once)
+        const recentRate = (span) => {
+          const g = S.events
+            .filter((e) => now - e.t <= span)
+            .reduce((a, e) => a + (norm ? (e.x / S.reqEst) * 100 : e.g), 0);
+          const w = Math.min(ms, span);
+          return w > 20000 && g > 0 ? perHour(g, w) : null;
+        };
+        const r5 = recentRate(300000),
+          r15 = recentRate(900000);
+        setNum("rate5v", rateWin() === 15 ? r15 : r5, fRate5);
         if (S.running && ms - S.lastSample >= 10000 && ms > 20000) {
           S.lastSample = ms;
-          S.samples.push({ t: ms, r: r5, n: mesoTracked() ? netProfit() : null });
+          S.samples.push({ t: ms, r: r5, r15, n: mesoTracked() ? netProfit() : null });
           if (S.samples.length > 2000) S.samples.shift();
         }
         drawLive();
@@ -1563,7 +1614,7 @@
         setNum("pExtra", S.extra, fMoney);
         const ready = mesoTracked() && ms > 20000;
         setNum("pRate", ready ? net / hrs : null, fMoney);
-        const m5 = S.mEvents.filter((e) => now - e.t <= 300000).reduce((a, e) => a + e.g, 0);
+        const m5 = S.mEvents.filter((e) => now - e.t <= winMs).reduce((a, e) => a + e.g, 0);
         setNum("pLast5", win > 20000 && m5 > 0 ? m5 / (win / 3600000) : null, fMoney);
         const rmr = parseFloat(($("rmRate").value || "").replace(",", ".")),
           rmc = $("rmCur").value || "$";
@@ -1610,6 +1661,21 @@
         g.x.textAlign = "center";
         g.x.fillText(text, g.w / 2, g.h / 2);
       }
+      /* "last 5 / 15 minutes": your choice for the recent EXP/hour, the mesos one, the graph and the pop-out */
+      const rateWin = () => (store.get("rateWin", 5) === 15 ? 15 : 5);
+      function showRateWin() {
+        document.querySelectorAll(".seg button").forEach((b) => b.classList.toggle("on", +b.dataset.win === rateWin()));
+        document.querySelectorAll(".winTxt").forEach((e) => (e.textContent = rateWin()));
+      }
+      document.querySelectorAll(".seg button").forEach(
+        (b) =>
+          (b.onclick = () => {
+            store.set("rateWin", +b.dataset.win);
+            showRateWin();
+            render();
+          }),
+      );
+      showRateWin();
       function drawLive() {
         const c = $("liveChart"),
           g = setupCanvas(c);
@@ -1628,7 +1694,8 @@
           ph = h - T - B,
           tMax = sm[sm.length - 1].t,
           tMin = sm[0].t;
-        const rs = sm.filter((p) => p.r !== null).map((p) => p.r),
+        const rOf = rateWin() === 15 ? (p) => ("r15" in p ? p.r15 : p.r) : (p) => p.r; // older points only have 5 min
+        const rs = sm.map(rOf).filter((v) => v !== null),
           ns = sm.filter((p) => p.n !== null).map((p) => p.n);
         const rMax = Math.max(1, ...rs) * 1.1,
           nMax = Math.max(0, ...ns),
@@ -1679,7 +1746,7 @@
           x.stroke();
         };
         line(
-          (p) => p.r,
+          rOf,
           COL.exp,
           (v) => T + ph - (v / rMax) * ph,
         );
@@ -1979,6 +2046,8 @@ body{background:linear-gradient(#bfe6ff,#e9f6ff);font:15px/1.3 "Fredoka","Trebuc
 .bar span{position:absolute;inset:0;text-align:center;color:#fff;font:700 12px/14px "Fredoka",sans-serif;text-shadow:0 1px 2px #000}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
 .l{font:600 10px "Fredoka",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#7d6552}
+.s5{font:600 10px/1.1 "Fredoka",sans-serif;color:#e8742a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.s5.m{color:#2f9e2f}
 .v{font:700 17px/1.15 "Fredoka",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .v small{font:500 11px "Fredoka",sans-serif;color:#7d6552}
 .btns{display:flex;gap:6px;margin-top:auto}
@@ -2012,15 +2081,15 @@ button:active{transform:translateY(1px)}
     <div class="row"><button id="pYes">Yes</button><button id="pNo">No, read again</button></div>
   </div>
   <div class="grid" id="pGrid">
-    <div><div class="l">EXP / hour</div><div class="v"><span id="pRate">--</span> <small id="pUnit"></small></div></div>
+    <div><div class="l">EXP / hour</div><div class="v"><span id="pRate">--</span> <small id="pUnit"></small></div><div class="s5"><span class="pWin">5</span> min: <span id="pR5">--</span></div></div>
     <div><div class="l">Next level</div><div class="v" id="pNext">--</div></div>
     <div><div class="l">Net mesos</div><div class="v" id="pNetv">--</div></div>
-    <div><div class="l">Mesos / hour</div><div class="v" id="pMph">--</div></div>
+    <div><div class="l">Mesos / hour</div><div class="v" id="pMph">--</div><div class="s5 m"><span class="pWin">5</span> min: <span id="pM5">--</span></div></div>
   </div>
   <div class="invst" id="pInvSt" hidden><span>Mesos <b id="pMesos">--</b></span><span id="pInvTxt"></span></div>
   <div class="btns"><button id="pPause">Start</button><button id="pStop">Stop &amp; save</button></div>
 </div>`;
-      const POP_MAP = { pPct: "gtext", pRate: "rate", pNext: "tToLevel", pNetv: "pNet", pMph: "pRate" }; // pop-out field -> main tracker number
+      const POP_MAP = { pPct: "gtext", pRate: "rate", pNext: "tToLevel", pNetv: "pNet", pMph: "pRate", pR5: "rate5v", pM5: "pLast5" }; // pop-out field -> main tracker number
       function buildPop(w) {
         const doc = w.document;
         doc.title = "Grind tracker";
@@ -2060,6 +2129,9 @@ button:active{transform:translateY(1px)}
             live = btn === "Pause",
             paused = btn === "Resume";
           g("pUnit").textContent = reqExp() ? "EXP/h" : "%/h";
+          doc.querySelectorAll(".pWin").forEach((e) => {
+            if (e.textContent !== String(rateWin())) e.textContent = rateWin();
+          });
           // problems and questions from the main page, so the game and this window are all you need
           const stuckOn = !$("rescanRow").hidden;
           g("pAlert").hidden = !stuckOn;
@@ -2461,16 +2533,18 @@ button:active{transform:translateY(1px)}
                   : ""),
               new Date(s.date).toLocaleDateString(),
               fmtT(s.ms),
-              (s.startPct == null ? "-" : s.startPct.toFixed(2) + "%") +
-                " / " +
-                (s.mStart == null ? "-" : fmtM(s.mStart)),
+              expEnds(s),
+              (s.mStart == null ? "-" : s.mStart.toLocaleString()) +
+                "\n→ " +
+                (s.mEnd == null ? "-" : s.mEnd.toLocaleString()),
               s.total.toFixed(2) + "%",
               s.req ? Math.round((s.rate / 100) * s.req).toLocaleString() + " EXP/h" : s.rate.toFixed(2) + " %/h",
               s.profitRate === undefined ? "-" : fmtM(s.profitRate) + "/h",
             ];
-            cells.forEach((c) => {
+            cells.forEach((c, k) => {
               const td = document.createElement("td");
               td.textContent = c;
+              if (k === 3 || k === 4) td.className = "ends";
               tr.appendChild(td);
             });
             const td = document.createElement("td"),
@@ -2486,6 +2560,17 @@ button:active{transform:translateY(1px)}
             tr.appendChild(td);
             $("hist").appendChild(tr);
           });
+      }
+      // EXP % at the start and end of a saved session. Older saves have no end %, so it is worked out (marked ~).
+      function expEnds(s) {
+        if (s.startPct == null) return "-";
+        let end = s.endPct,
+          guess = "";
+        if (end == null) {
+          end = (s.startPct + s.total) % 100;
+          guess = "~";
+        }
+        return s.startPct.toFixed(2) + "%\n→ " + guess + end.toFixed(2) + "%";
       }
       function saveSession() {
         const ms = elapsedMs();
@@ -2516,6 +2601,7 @@ button:active{transform:translateY(1px)}
           startAbs: S.startAbs,
           mStart: S.mStart,
           mEnd: S.mNow,
+          endPct: S.last,
         });
         store.set("sessions", l);
         drawHist();
@@ -2751,9 +2837,49 @@ button:active{transform:translateY(1px)}
           d[i * 4 + 3] = 255;
         }
         if (canvasId === "roi") eraseBrackets(d, c.width, c.height);
+        if (canvasId === "roi2") eraseFrame(d, c.width, c.height);
         x.putImageData(im, 0, 0);
         c.hidden = false;
         return c;
+      }
+      /* The mesos box often catches the dark window frame around the white number panel (and the word MESOS).
+   Those big black areas make the reader return nothing, so paint every big black blob that touches the edge white.
+   A digit touching the edge is small, so it stays. */
+      function eraseFrame(d, W, H) {
+        const ink = new Uint8Array(W * H);
+        for (let i = 0; i < W * H; i++) ink[i] = d[i * 4] === 0 ? 1 : 0;
+        const seen = new Uint8Array(W * H),
+          stack = [];
+        for (let s = 0; s < W * H; s++) {
+          if (!ink[s] || seen[s]) continue;
+          let x0 = W,
+            y0 = H,
+            x1 = 0,
+            y1 = 0;
+          const pts = [];
+          seen[s] = 1;
+          stack.push(s);
+          while (stack.length) {
+            const p = stack.pop(),
+              px = p % W,
+              py = (p - px) / W;
+            pts.push(p);
+            if (px < x0) x0 = px;
+            if (px > x1) x1 = px;
+            if (py < y0) y0 = py;
+            if (py > y1) y1 = py;
+            for (const q of [px > 0 ? p - 1 : -1, px < W - 1 ? p + 1 : -1, py > 0 ? p - W : -1, py < H - 1 ? p + W : -1])
+              if (q >= 0 && ink[q] && !seen[q]) {
+                seen[q] = 1;
+                stack.push(q);
+              }
+          }
+          const edge = x0 === 0 || y0 === 0 || x1 === W - 1 || y1 === H - 1,
+            bw = x1 - x0 + 1,
+            bh = y1 - y0 + 1;
+          if (edge && (bw > W * 0.4 || pts.length > W * H * 0.06 || (bh > H * 0.9 && bw > H * 0.6)))
+            for (const p of pts) d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = 255;
+        }
       }
       /* The "[" and "]" around the percent are thin and a little shorter than the digits. The reader keeps turning "[" into a 1
    (so [2.83%] became 12.83%), so we find those shapes in the black-and-white picture and paint them white before reading. */
@@ -4047,6 +4173,35 @@ button:active{transform:translateY(1px)}
         ["White Map", "Hidden Street", "", 0, 0],
         ["White Map with Mob", "Hidden Street", "", 0, 0],
         ["Wild Kargo's Area", "Victoria Island", "Sleepywood", 0, 0],
+        ["Forgotten Hollow", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["Cave Fairy Sanctuary", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["Cave Fairy Store", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["The Faded Threshold", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["Bygone Days", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["Forgotten Entrance III", "Victoria Island", "Forgotten Hollow", 39, 43],
+        ["Forgotten Entrance II", "Victoria Island", "Forgotten Hollow", 39, 44],
+        ["Forgotten Entrance I", "Victoria Island", "Forgotten Hollow", 39, 45],
+        ["Primeval Forest III", "Victoria Island", "Forgotten Hollow", 40, 45],
+        ["Primeval Forest II", "Victoria Island", "Forgotten Hollow", 42, 47],
+        ["Primeval Forest I", "Victoria Island", "Forgotten Hollow", 39, 47],
+        ["The Valley of Death", "Victoria Island", "Forgotten Hollow", 42, 49],
+        ["Hanging Gardens of Rot", "Victoria Island", "Forgotten Hollow", 40, 49],
+        ["Forgotten Dungeon Tunnel", "Victoria Island", "Forgotten Hollow", 39, 44],
+        ["The Faded Canopy", "Victoria Island", "Forgotten Hollow", 40, 47],
+        ["The End of Fleeting Light", "Victoria Island", "Forgotten Hollow", 42, 52],
+        ["Forbidden Entrance", "Victoria Island", "Forgotten Hollow", 45, 52],
+        ["Perilous Descent I", "Victoria Island", "Forgotten Hollow", 45, 49],
+        ["Perilous Descent II", "Victoria Island", "Forgotten Hollow", 45, 52],
+        ["Perilous Descent III", "Victoria Island", "Forgotten Hollow", 45, 52],
+        ["Decayed Tunnel I", "Victoria Island", "Forgotten Hollow", 45, 52],
+        ["Someone Else's Grave", "Victoria Island", "Forgotten Hollow", 55, 62],
+        ["Rotten House", "Victoria Island", "Forgotten Hollow", 0, 0],
+        ["Decayed Tunnel II", "Victoria Island", "Forgotten Hollow", 42, 49],
+        ["Decayed Tunnel III", "Victoria Island", "Forgotten Hollow", 45, 56],
+        ["Lingering Regret", "Victoria Island", "Forgotten Hollow", 48, 56],
+        ["Precipice of Darkness", "Victoria Island", "Forgotten Hollow", 52, 60],
+        ["Another Sanctuary", "Victoria Island", "Forgotten Hollow", 54, 61],
+        ["Dilapidated Tomb", "Victoria Island", "Forgotten Hollow", 54, 61],
       ];
       /* ---------- map dropdown: search the real map list, or type your own spot name ---------- */
       const MAPLIST = MAPS.map((m, i) => ({
@@ -4076,14 +4231,15 @@ button:active{transform:translateY(1px)}
         $("mapAuto").textContent = m
           ? [m.town, m.region].filter(Boolean).join(", ") +
             (m.lo ? " · level " + m.lo + (m.hi > m.lo ? "-" + m.hi : "") : "")
-          : "";
+          : mapInp.value.trim()
+            ? "✏️ Your own map (not in the list)"
+            : "";
       }
       function addOpt(m, idx, sel) {
         const d = document.createElement("div");
-        d.className = "opt" + (sel ? " sel" : "");
+        d.className = "opt" + (sel ? " sel" : "") + (m.own ? " own" : "");
         d.id = "mapopt" + idx;
         d.setAttribute("role", "option");
-        d.dataset.i = m.i;
         d.dataset.pos = idx;
         const a = document.createElement("span");
         a.className = "on";
@@ -4116,10 +4272,13 @@ button:active{transform:translateY(1px)}
           mapShown.push(m);
           addOpt(m, mapShown.length - 1, sel);
         };
-        const exact = !typing && mapByName(mapInp.value); // opening on a map you already picked: show the whole list; typing always filters
+        const typed = mapInp.value.trim(),
+          known = mapByName(typed);
+        const exact = !typing && (known || typed); // opening on a map you already picked: show the whole list; typing always filters
         if (!terms.length || exact) {
           // nothing typed (or a map already picked): show everything, grouped by town
-          const rec = recentMaps().map(mapByName).filter(Boolean);
+          add({ name: "Other (new map)", town: "type its name", own: "other" }, false);
+          const rec = recentMaps().map((n) => mapByName(n) || { name: n, town: "your own map", own: "name" });
           if (rec.length) {
             grp("Recent");
             rec.forEach((m) => add(m, m.name.toLowerCase() === q));
@@ -4147,17 +4306,12 @@ button:active{transform:translateY(1px)}
                 a.name.localeCompare(b.name),
             )
             .slice(0, 60);
-          if (!hits.length) {
-            const e = document.createElement("div");
-            e.className = "combo-empty";
-            e.textContent =
-              'No map named "' + mapInp.value.trim() + '" in the list. It will be kept as your own spot name.';
-            mapBox.appendChild(e);
-          } else {
+          if (!known) add({ name: typed, town: "use as my own map (new / not in the list)", own: "name" }, false);
+          if (hits.length) {
             grp(hits.length + (hits.length === 1 ? " match" : " matches"));
             hits.forEach((m) => add(m, false));
-            setAct(0, false);
           }
+          setAct(!known && hits.length ? 1 : 0, false); // Enter picks the best list match; the first row keeps your own name
         }
       }
       function setAct(n, scroll) {
@@ -4184,6 +4338,17 @@ button:active{transform:translateY(1px)}
         mapInp.setAttribute("aria-expanded", "false");
       }
       function pickMap(m) {
+        if (m.own === "other") {
+          // empty box, ready to type a new map's name
+          mapInp.value = "";
+          mapInp.placeholder = "Type the new map's name, then Enter";
+          store.set("map", "");
+          showMapInfo();
+          mapInp.focus();
+          openMaps(true);
+          return;
+        }
+        mapInp.placeholder = "Search a map, like Ant Tunnel";
         mapInp.value = m.name;
         store.set("map", m.name);
         pushRecent(m.name);
@@ -4217,7 +4382,7 @@ button:active{transform:translateY(1px)}
       mapBox.addEventListener("mousedown", (e) => {
         e.preventDefault(); // keep the text box focused
         const o = e.target.closest(".opt");
-        if (o) pickMap(MAPLIST[+o.dataset.i]);
+        if (o) pickMap(mapShown[+o.dataset.pos]);
       });
       mapBox.addEventListener("mousemove", (e) => {
         const o = e.target.closest(".opt");

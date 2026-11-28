@@ -11,9 +11,7 @@
     "region": "Hidden Street",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "ligator"
-    ]
+    "monsters": ["ligator"]
   },
   {
     "id": "1st-accompaniment-2nd-stage",
@@ -69,10 +67,7 @@
     "region": "Hidden Street",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "green-mushroom",
-      "horny-mushroom"
-    ]
+    "monsters": ["green-mushroom", "horny-mushroom"]
   },
   {
     "id": "1st-accompaniment-exit",
@@ -100,11 +95,7 @@
     "region": "Hidden Street",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "curse-eye",
-      "jr-necki",
-      "king-slime"
-    ]
+    "monsters": ["curse-eye", "jr-necki", "king-slime"]
   },
   {
     "id": "3-way-road-split",
@@ -148,15 +139,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "slime",
-      "snail"
-    ]
+    "monsters": ["blue-snail", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "slime", "snail"]
   },
   {
     "id": "a-hill-west-of-henesys",
@@ -193,18 +176,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104030000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      4,
-      7
-    ],
-    "monsters": [
-      "blue-snail",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [4, 7],
+    "monsters": ["blue-snail", "pig", "red-snail", "ribbon-pig", "slime", "stump"]
   },
   {
     "id": "a-look-out-shed-around-the-beach",
@@ -237,14 +210,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      38
-    ],
-    "monsters": [
-      "lorang",
-      "lupin"
-    ]
+    "recommended_level": [37, 38],
+    "monsters": ["lorang", "lupin"]
   },
   {
     "id": "a-split-road",
@@ -277,11 +244,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "shroom"
-    ]
+    "monsters": ["blue-snail", "red-snail", "shroom"]
   },
   {
     "id": "amherst",
@@ -420,9 +383,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100000002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "orange-mushroom"
-    ]
+    "monsters": ["orange-mushroom"]
   },
   {
     "id": "another-entrance",
@@ -492,13 +453,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      40
-    ],
-    "monsters": [
-      "cold-eye"
-    ]
+    "recommended_level": [40, 40],
+    "monsters": ["cold-eye"]
   },
   {
     "id": "ant-tunnel-for-bowman",
@@ -520,14 +476,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/108000100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      35,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [35, 35],
+    "monsters": ["evil-eye", "zombie-mushroom"]
   },
   {
     "id": "ant-tunnel-i",
@@ -560,14 +510,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105050000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "ant-tunnel-ii",
@@ -600,14 +544,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105050100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "ant-tunnel-iii",
@@ -640,14 +578,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105050200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "ant-tunnel-iv",
@@ -680,14 +612,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105050300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "ant-tunnel-park",
@@ -722,15 +648,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      27
-    ],
-    "monsters": [
-      "evil-eye",
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 27],
+    "monsters": ["evil-eye", "horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "b1-area-1",
@@ -750,9 +669,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "super-jr-necki"
-    ]
+    "monsters": ["super-jr-necki"]
   },
   {
     "id": "b1-area-2",
@@ -772,9 +689,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "super-stirge"
-    ]
+    "monsters": ["super-stirge"]
   },
   {
     "id": "b1-subway-depot",
@@ -789,9 +704,7 @@
     "town": "Kerning City",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "bubbling"
-    ]
+    "monsters": ["bubbling"]
   },
   {
     "id": "b2-area-1",
@@ -846,10 +759,7 @@
     "town": "Kerning City",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "jr-boogie-1",
-      "jr-wraith"
-    ]
+    "monsters": ["jr-boogie-1", "jr-wraith"]
   },
   {
     "id": "b3-area-1",
@@ -869,9 +779,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "super-stirge"
-    ]
+    "monsters": ["super-stirge"]
   },
   {
     "id": "b3-area-2",
@@ -926,11 +834,7 @@
     "town": "Kerning City",
     "kind": "field",
     "exits": [],
-    "monsters": [
-      "jr-boogie-1",
-      "jr-boogie-2",
-      "wraith"
-    ]
+    "monsters": ["jr-boogie-1", "jr-boogie-2", "wraith"]
   },
   {
     "id": "beach-hunting-ground",
@@ -957,20 +861,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104010002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      7,
-      10
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "shroom",
-      "slime",
-      "snail"
-    ]
+    "recommended_level": [7, 10],
+    "monsters": ["blue-snail", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "shroom", "slime", "snail"]
   },
   {
     "id": "before-takeoff-to-orbis",
@@ -1046,15 +938,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103010001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      4,
-      12
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "octopus",
-      "orange-mushroom"
-    ]
+    "recommended_level": [4, 12],
+    "monsters": ["blue-mushroom", "octopus", "orange-mushroom"]
   },
   {
     "id": "clang-and-lorang",
@@ -1081,15 +966,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110030001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      38,
-      49
-    ],
-    "monsters": [
-      "clang",
-      "lorang",
-      "tortie"
-    ]
+    "recommended_level": [38, 49],
+    "monsters": ["clang", "lorang", "tortie"]
   },
   {
     "id": "construction-site-north-of-kerning-city",
@@ -1125,14 +1003,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "blue-mushroom",
-      "dark-stump",
-      "octopus",
-      "orange-mushroom",
-      "red-snail"
-    ]
+    "monsters": ["axe-stump", "blue-mushroom", "dark-stump", "octopus", "orange-mushroom", "red-snail"]
   },
   {
     "id": "damp-forest",
@@ -1159,15 +1030,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000501/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "jr-necki",
-      "octopus",
-      "slime"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["jr-necki", "octopus", "slime"]
   },
   {
     "id": "damp-tree-forest",
@@ -1204,16 +1068,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000500/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      24
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "jr-necki",
-      "octopus",
-      "slime"
-    ]
+    "recommended_level": [22, 24],
+    "monsters": ["dark-axe-stump", "jr-necki", "octopus", "slime"]
   },
   {
     "id": "dangerous-croko-i",
@@ -1245,12 +1101,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "croco",
-      "jr-necki",
-      "ligator",
-      "slime"
-    ]
+    "monsters": ["croco", "jr-necki", "ligator", "slime"]
   },
   {
     "id": "dangerous-croko-ii",
@@ -1286,11 +1137,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "croco",
-      "jr-necki",
-      "slime"
-    ]
+    "monsters": ["croco", "jr-necki", "slime"]
   },
   {
     "id": "dangerous-forest",
@@ -1317,16 +1164,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/50000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      8
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "snail"
-    ]
+    "recommended_level": [1, 8],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "snail"]
   },
   {
     "id": "dangerous-steam",
@@ -1359,15 +1198,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105060000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      20,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "stirge",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [20, 24],
+    "monsters": ["horny-mushroom", "stirge", "zombie-mushroom"]
   },
   {
     "id": "dangerous-valley",
@@ -1398,14 +1230,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      25,
-      32
-    ],
-    "monsters": [
-      "copper-drake",
-      "fire-boar"
-    ]
+    "recommended_level": [25, 32],
+    "monsters": ["copper-drake", "fire-boar"]
   },
   {
     "id": "dangerous-valley-ii",
@@ -1432,15 +1258,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      32,
-      32
-    ],
-    "monsters": [
-      "copper-drake",
-      "fire-boar",
-      "red-drake"
-    ]
+    "recommended_level": [32, 32],
+    "monsters": ["copper-drake", "fire-boar", "red-drake"]
   },
   {
     "id": "dark-cave",
@@ -1473,15 +1292,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105050400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      20,
-      24
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "stirge",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [20, 24],
+    "monsters": ["horny-mushroom", "stirge", "zombie-mushroom"]
   },
   {
     "id": "deep-ant-tunnel-i",
@@ -1514,16 +1326,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105060100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "horny-mushroom",
-      "jr-boogie-2",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 35],
+    "monsters": ["evil-eye", "horny-mushroom", "jr-boogie-2", "zombie-mushroom"]
   },
   {
     "id": "deep-ant-tunnel-ii",
@@ -1556,15 +1360,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      27
-    ],
-    "monsters": [
-      "evil-eye",
-      "horny-mushroom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [22, 27],
+    "monsters": ["evil-eye", "horny-mushroom", "zombie-mushroom"]
   },
   {
     "id": "deep-forest",
@@ -1600,15 +1397,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105030000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "dark-axe-stump",
-      "dark-stump",
-      "green-mushroom",
-      "horny-mushroom",
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["dark-axe-stump", "dark-stump", "green-mushroom", "horny-mushroom", "slime", "snail", "stump"]
   },
   {
     "id": "deep-valley-i",
@@ -1645,19 +1434,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      17,
-      19
-    ],
-    "monsters": [
-      "axe-stump",
-      "blue-snail",
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "red-snail",
-      "wild-boar"
-    ]
+    "recommended_level": [17, 19],
+    "monsters": ["axe-stump", "blue-snail", "dark-axe-stump", "dark-stump", "fire-boar", "red-snail", "wild-boar"]
   },
   {
     "id": "deep-valley-ii",
@@ -1693,17 +1471,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      17,
-      19
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "wild-boar"
-    ]
+    "recommended_level": [17, 19],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "fire-boar", "wild-boar"]
   },
   {
     "id": "deep-valley-iii",
@@ -1734,17 +1503,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      19,
-      23
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "wild-boar"
-    ]
+    "recommended_level": [19, 23],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "fire-boar", "wild-boar"]
   },
   {
     "id": "downstairs-at-the-forest",
@@ -1771,16 +1531,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040110/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      37
-    ],
-    "monsters": [
-      "green-mushroom",
-      "horny-mushroom",
-      "lupin",
-      "slime"
-    ]
+    "recommended_level": [37, 37],
+    "monsters": ["green-mushroom", "horny-mushroom", "lupin", "slime"]
   },
   {
     "id": "drake-hunting-ground",
@@ -1813,15 +1565,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105080000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      35,
-      50
-    ],
-    "monsters": [
-      "drake",
-      "horny-mushroom",
-      "jr-boogie-2"
-    ]
+    "recommended_level": [35, 50],
+    "monsters": ["drake", "horny-mushroom", "jr-boogie-2"]
   },
   {
     "id": "drakes-meal-table",
@@ -1853,12 +1598,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "cold-eye",
-      "drake",
-      "snail",
-      "wild-kargo"
-    ]
+    "monsters": ["cold-eye", "drake", "snail", "wild-kargo"]
   },
   {
     "id": "dungeon-southern-forest-i",
@@ -1885,13 +1625,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      6,
-      6
-    ],
-    "monsters": [
-      "slime"
-    ]
+    "recommended_level": [6, 6],
+    "monsters": ["slime"]
   },
   {
     "id": "dungeon-southern-forest-ii",
@@ -1918,14 +1653,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      6,
-      6
-    ],
-    "monsters": [
-      "green-mushroom",
-      "slime"
-    ]
+    "recommended_level": [6, 6],
+    "monsters": ["green-mushroom", "slime"]
   },
   {
     "id": "dungeon-southern-forest-iii",
@@ -1952,14 +1681,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040003/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      14,
-      15
-    ],
-    "monsters": [
-      "green-mushroom",
-      "slime"
-    ]
+    "recommended_level": [14, 15],
+    "monsters": ["green-mushroom", "slime"]
   },
   {
     "id": "dungeon-southern-forest-iv",
@@ -1986,16 +1709,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040004/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      15,
-      15
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "green-mushroom",
-      "horny-mushroom",
-      "slime"
-    ]
+    "recommended_level": [15, 15],
+    "monsters": ["blue-mushroom", "green-mushroom", "horny-mushroom", "slime"]
   },
   {
     "id": "east-domain-of-perion",
@@ -2066,9 +1781,7 @@
         "direction": "east"
       }
     ],
-    "monsters": [
-      "tutorial-jr-sentinel"
-    ]
+    "monsters": ["tutorial-jr-sentinel"]
   },
   {
     "id": "east-rocky-mountain-i",
@@ -2104,12 +1817,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "dark-stump",
-      "red-snail",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "dark-stump", "red-snail", "stump"]
   },
   {
     "id": "east-rocky-mountain-ii",
@@ -2140,15 +1848,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030401/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      5,
-      11
-    ],
-    "monsters": [
-      "axe-stump",
-      "red-snail",
-      "stump"
-    ]
+    "recommended_level": [5, 11],
+    "monsters": ["axe-stump", "red-snail", "stump"]
   },
   {
     "id": "east-rocky-mountain-iii",
@@ -2179,16 +1880,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030402/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      11,
-      17
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-stump",
-      "red-snail",
-      "stump"
-    ]
+    "recommended_level": [11, 17],
+    "monsters": ["axe-stump", "dark-stump", "red-snail", "stump"]
   },
   {
     "id": "east-rocky-mountain-iv",
@@ -2219,16 +1912,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030403/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      17,
-      23
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "snail"
-    ]
+    "recommended_level": [17, 23],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "snail"]
   },
   {
     "id": "east-rocky-mountain-v",
@@ -2259,16 +1944,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030404/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      17,
-      23
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "red-snail"
-    ]
+    "recommended_level": [17, 23],
+    "monsters": ["dark-axe-stump", "dark-stump", "fire-boar", "red-snail"]
   },
   {
     "id": "east-rocky-mountain-vi",
@@ -2299,17 +1976,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030405/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      23,
-      25
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "lupin"
-    ]
+    "recommended_level": [23, 25],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "fire-boar", "lupin"]
   },
   {
     "id": "east-rocky-mountain-vii",
@@ -2336,15 +2004,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030406/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      25,
-      25
-    ],
-    "monsters": [
-      "copper-drake",
-      "dark-axe-stump",
-      "fire-boar"
-    ]
+    "recommended_level": [25, 25],
+    "monsters": ["copper-drake", "dark-axe-stump", "fire-boar"]
   },
   {
     "id": "ellinia",
@@ -2518,16 +2179,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104020000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "slime", "snail", "stump"]
   },
   {
     "id": "free-market-1",
@@ -2827,12 +2479,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010103/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "lupin",
-      "stone-golem"
-    ]
+    "monsters": ["blue-mushroom", "fairy-4", "lupin", "stone-golem"]
   },
   {
     "id": "golems-temple-ii",
@@ -2858,12 +2505,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010104/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "lupin",
-      "stone-golem"
-    ]
+    "monsters": ["blue-mushroom", "fairy-4", "lupin", "stone-golem"]
   },
   {
     "id": "golems-temple-iii",
@@ -2889,12 +2531,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010105/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "lupin",
-      "stone-golem"
-    ]
+    "monsters": ["blue-mushroom", "fairy-4", "lupin", "stone-golem"]
   },
   {
     "id": "golems-temple-iv",
@@ -2920,11 +2557,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010106/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "stone-golem"
-    ]
+    "monsters": ["blue-mushroom", "fairy-4", "stone-golem"]
   },
   {
     "id": "henesys",
@@ -3040,18 +2673,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      19,
-      24
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "green-mushroom",
-      "iron-hog",
-      "lupin",
-      "slime",
-      "stone-golem"
-    ]
+    "recommended_level": [19, 24],
+    "monsters": ["blue-mushroom", "green-mushroom", "iron-hog", "lupin", "slime", "stone-golem"]
   },
   {
     "id": "henesys-hair-salon",
@@ -3108,19 +2731,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      14
-    ],
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "orange-mushroom",
-      "red-snail",
-      "shroom",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [1, 14],
+    "monsters": ["blue-snail", "green-mushroom", "orange-mushroom", "red-snail", "shroom", "slime", "stump"]
   },
   {
     "id": "henesys-hunting-ground-ii",
@@ -3151,19 +2763,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104040001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      7,
-      15
-    ],
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "orange-mushroom",
-      "red-snail",
-      "shroom",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [7, 15],
+    "monsters": ["blue-snail", "green-mushroom", "orange-mushroom", "red-snail", "shroom", "slime", "stump"]
   },
   {
     "id": "henesys-hunting-ground-iii",
@@ -3190,18 +2791,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104040002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      8,
-      15
-    ],
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "orange-mushroom",
-      "red-snail",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [8, 15],
+    "monsters": ["blue-snail", "green-mushroom", "orange-mushroom", "red-snail", "slime", "stump"]
   },
   {
     "id": "henesys-market",
@@ -3433,14 +3024,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      46,
-      49
-    ],
-    "monsters": [
-      "clang",
-      "tortie"
-    ]
+    "recommended_level": [46, 49],
+    "monsters": ["clang", "tortie"]
   },
   {
     "id": "hunting-ground-in-the-deep-forest-i",
@@ -3473,19 +3058,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      33
-    ],
-    "monsters": [
-      "curse-eye",
-      "green-mushroom",
-      "jr-boogie-1",
-      "jr-necki",
-      "octopus",
-      "slime",
-      "snail"
-    ]
+    "recommended_level": [27, 33],
+    "monsters": ["curse-eye", "green-mushroom", "jr-boogie-1", "jr-necki", "octopus", "slime", "snail"]
   },
   {
     "id": "hunting-ground-in-the-deep-forest-ii",
@@ -3513,17 +3087,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      33,
-      33
-    ],
-    "monsters": [
-      "curse-eye",
-      "horny-mushroom",
-      "lupin",
-      "slime",
-      "snail"
-    ]
+    "recommended_level": [33, 33],
+    "monsters": ["curse-eye", "horny-mushroom", "lupin", "slime", "snail"]
   },
   {
     "id": "hunting-ground-middle-of-the-forest-i",
@@ -3550,16 +3115,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/1000005/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      4
-    ],
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "shroom",
-      "snail"
-    ]
+    "recommended_level": [1, 4],
+    "monsters": ["blue-snail", "red-snail", "shroom", "snail"]
   },
   {
     "id": "hunting-ground-middle-of-the-forest-ii",
@@ -3586,17 +3143,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/1000006/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      8
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "shroom",
-      "snail"
-    ]
+    "recommended_level": [1, 8],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "shroom", "snail"]
   },
   {
     "id": "in-a-small-forest",
@@ -3623,17 +3171,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/40000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      8
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "shroom",
-      "snail"
-    ]
+    "recommended_level": [1, 8],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "shroom", "snail"]
   },
   {
     "id": "kerning-city",
@@ -3755,13 +3294,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "octopus",
-      "orange-mushroom",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "green-mushroom", "octopus", "orange-mushroom", "stump"]
   },
   {
     "id": "kerning-city-hair-salon",
@@ -3817,15 +3350,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103030000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "shroom",
-      "slime"
-    ]
+    "monsters": ["blue-snail", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "shroom", "slime"]
   },
   {
     "id": "kerning-city-middle-forest-ii",
@@ -3855,16 +3380,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103030100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "shroom",
-      "slime"
-    ]
+    "monsters": ["blue-snail", "green-mushroom", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "shroom", "slime"]
   },
   {
     "id": "kerning-city-middle-forest-iii",
@@ -3890,16 +3406,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103030200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "green-mushroom",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "slime",
-      "snail"
-    ]
+    "monsters": ["blue-snail", "green-mushroom", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "slime", "snail"]
   },
   {
     "id": "kerning-city-pharmacy",
@@ -4133,16 +3640,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101040001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      23,
-      35
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "jr-boogie-1",
-      "jr-boogie-2",
-      "wild-boar"
-    ]
+    "recommended_level": [23, 35],
+    "monsters": ["dark-axe-stump", "jr-boogie-1", "jr-boogie-2", "wild-boar"]
   },
   {
     "id": "line-1-area-1",
@@ -4166,9 +3665,7 @@
         "kind": "hidden"
       }
     ],
-    "monsters": [
-      "bubbling"
-    ]
+    "monsters": ["bubbling"]
   },
   {
     "id": "line-1-area-2",
@@ -4192,10 +3689,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "jr-wraith",
-      "stirge"
-    ]
+    "monsters": ["jr-wraith", "stirge"]
   },
   {
     "id": "line-1-area-3",
@@ -4219,11 +3713,7 @@
         "kind": "hidden"
       }
     ],
-    "monsters": [
-      "jr-wraith",
-      "stirge",
-      "wraith"
-    ]
+    "monsters": ["jr-wraith", "stirge", "wraith"]
   },
   {
     "id": "line-1-area-4",
@@ -4243,9 +3733,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "wraith"
-    ]
+    "monsters": ["wraith"]
   },
   {
     "id": "line-2-area-1",
@@ -4269,10 +3757,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "jr-necki",
-      "jr-wraith"
-    ]
+    "monsters": ["jr-necki", "jr-wraith"]
   },
   {
     "id": "line-2-area-2",
@@ -4296,11 +3781,7 @@
         "kind": "hidden"
       }
     ],
-    "monsters": [
-      "jr-necki",
-      "jr-wraith",
-      "wraith"
-    ]
+    "monsters": ["jr-necki", "jr-wraith", "wraith"]
   },
   {
     "id": "line-2-area-3",
@@ -4320,9 +3801,7 @@
         "kind": "hidden"
       }
     ],
-    "monsters": [
-      "wraith"
-    ]
+    "monsters": ["wraith"]
   },
   {
     "id": "lith-harbor",
@@ -4458,14 +3937,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110030000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      38,
-      49
-    ],
-    "monsters": [
-      "clang",
-      "lorang"
-    ]
+    "recommended_level": [38, 49],
+    "monsters": ["clang", "lorang"]
   },
   {
     "id": "lorang-lorang",
@@ -4502,14 +3975,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110020000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      38
-    ],
-    "monsters": [
-      "lorang",
-      "lupin"
-    ]
+    "recommended_level": [37, 38],
+    "monsters": ["lorang", "lupin"]
   },
   {
     "id": "lorang-lorang-lorang",
@@ -4536,14 +4003,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/110020001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      38,
-      38
-    ],
-    "monsters": [
-      "lorang",
-      "tortie"
-    ]
+    "recommended_level": [38, 38],
+    "monsters": ["lorang", "tortie"]
   },
   {
     "id": "magic-library",
@@ -4589,10 +4050,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/108000200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "curse-eye",
-      "horny-mushroom"
-    ]
+    "monsters": ["curse-eye", "horny-mushroom"]
   },
   {
     "id": "marrs-forest",
@@ -4647,14 +4105,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040101/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      41
-    ],
-    "monsters": [
-      "green-mushroom",
-      "lupin"
-    ]
+    "recommended_level": [37, 41],
+    "monsters": ["green-mushroom", "lupin"]
   },
   {
     "id": "monkey-forest-ii",
@@ -4689,14 +4141,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040103/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      41
-    ],
-    "monsters": [
-      "lupin",
-      "zombie-lupin"
-    ]
+    "recommended_level": [37, 41],
+    "monsters": ["lupin", "zombie-lupin"]
   },
   {
     "id": "monkey-swamp-i",
@@ -4727,14 +4173,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000401/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      21,
-      37
-    ],
-    "monsters": [
-      "jr-necki",
-      "lupin"
-    ]
+    "recommended_level": [21, 37],
+    "monsters": ["jr-necki", "lupin"]
   },
   {
     "id": "monkey-swamp-ii",
@@ -4765,15 +4205,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000402/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      21,
-      41
-    ],
-    "monsters": [
-      "jr-necki",
-      "lupin",
-      "zombie-lupin"
-    ]
+    "recommended_level": [21, 41],
+    "monsters": ["jr-necki", "lupin", "zombie-lupin"]
   },
   {
     "id": "monkey-swamp-iii",
@@ -4800,14 +4233,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000403/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      21,
-      41
-    ],
-    "monsters": [
-      "jr-necki",
-      "zombie-lupin"
-    ]
+    "recommended_level": [21, 41],
+    "monsters": ["jr-necki", "zombie-lupin"]
   },
   {
     "id": "mushroom-garden-maple-island",
@@ -4834,15 +4261,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104030001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      8
-    ],
-    "monsters": [
-      "orange-mushroom",
-      "shroom",
-      "snail"
-    ]
+    "recommended_level": [1, 8],
+    "monsters": ["orange-mushroom", "shroom", "snail"]
   },
   {
     "id": "mushroom-garden-victoria-island",
@@ -4869,15 +4289,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104030001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      3,
-      8
-    ],
-    "monsters": [
-      "orange-mushroom",
-      "red-snail",
-      "shroom"
-    ]
+    "recommended_level": [3, 8],
+    "monsters": ["orange-mushroom", "red-snail", "shroom"]
   },
   {
     "id": "mushroom-town-nina",
@@ -5033,15 +4446,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102040001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      12,
-      15
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "octopus",
-      "orange-mushroom"
-    ]
+    "recommended_level": [12, 15],
+    "monsters": ["blue-mushroom", "octopus", "orange-mushroom"]
   },
   {
     "id": "over-the-wall",
@@ -5068,16 +4474,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101040002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      5,
-      23
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "stump"
-    ]
+    "recommended_level": [5, 23],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "stump"]
   },
   {
     "id": "perion",
@@ -5180,16 +4578,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      23
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "dark-stump",
-      "fire-boar",
-      "wild-boar"
-    ]
+    "recommended_level": [22, 23],
+    "monsters": ["dark-axe-stump", "dark-stump", "fire-boar", "wild-boar"]
   },
   {
     "id": "perion-street-corner",
@@ -5225,13 +4615,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "dark-stump",
-      "red-snail",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "dark-stump", "red-snail", "snail", "stump"]
   },
   {
     "id": "perion-weapon-store",
@@ -5311,9 +4695,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100000003/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "iron-hog"
-    ]
+    "monsters": ["iron-hog"]
   },
   {
     "id": "pig-park-ii",
@@ -5343,9 +4725,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100000004/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "iron-hog"
-    ]
+    "monsters": ["iron-hog"]
   },
   {
     "id": "regular-sauna",
@@ -5393,15 +4773,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104000100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      2
-    ],
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "slime"
-    ]
+    "recommended_level": [1, 2],
+    "monsters": ["blue-snail", "red-snail", "slime"]
   },
   {
     "id": "rocky-road-i",
@@ -5433,13 +4806,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "dark-stump",
-      "green-mushroom",
-      "red-snail",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["dark-stump", "green-mushroom", "red-snail", "snail", "stump"]
   },
   {
     "id": "rocky-road-ii",
@@ -5471,15 +4838,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "red-snail",
-      "snail",
-      "stump",
-      "wild-boar"
-    ]
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "red-snail", "snail", "stump", "wild-boar"]
   },
   {
     "id": "rocky-road-iii",
@@ -5511,13 +4870,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "red-snail",
-      "stump",
-      "wild-boar"
-    ]
+    "monsters": ["axe-stump", "dark-axe-stump", "red-snail", "stump", "wild-boar"]
   },
   {
     "id": "sanctuary-entrance-i",
@@ -5550,14 +4903,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090500/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      70
-    ],
-    "monsters": [
-      "cold-eye",
-      "tauromacis"
-    ]
+    "recommended_level": [40, 70],
+    "monsters": ["cold-eye", "tauromacis"]
   },
   {
     "id": "sanctuary-entrance-ii",
@@ -5590,14 +4937,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090600/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      70
-    ],
-    "monsters": [
-      "cold-eye",
-      "tauromacis"
-    ]
+    "recommended_level": [40, 70],
+    "monsters": ["cold-eye", "tauromacis"]
   },
   {
     "id": "sanctuary-entrance-iii",
@@ -5630,15 +4971,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090700/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      75
-    ],
-    "monsters": [
-      "cold-eye",
-      "tauromacis",
-      "taurospear"
-    ]
+    "recommended_level": [40, 75],
+    "monsters": ["cold-eye", "tauromacis", "taurospear"]
   },
   {
     "id": "sanctuary-entrance-iv",
@@ -5671,15 +5005,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090800/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      75
-    ],
-    "monsters": [
-      "cold-eye",
-      "tauromacis",
-      "taurospear"
-    ]
+    "recommended_level": [40, 75],
+    "monsters": ["cold-eye", "tauromacis", "taurospear"]
   },
   {
     "id": "sleepy-dungeon-i",
@@ -5710,19 +5037,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040301/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      37
-    ],
-    "monsters": [
-      "curse-eye",
-      "green-mushroom",
-      "horny-mushroom",
-      "jr-necki",
-      "lupin",
-      "octopus",
-      "slime"
-    ]
+    "recommended_level": [37, 37],
+    "monsters": ["curse-eye", "green-mushroom", "horny-mushroom", "jr-necki", "lupin", "octopus", "slime"]
   },
   {
     "id": "sleepy-dungeon-ii",
@@ -5753,19 +5069,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040302/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      41,
-      41
-    ],
-    "monsters": [
-      "curse-eye",
-      "dark-axe-stump",
-      "green-mushroom",
-      "horny-mushroom",
-      "jr-necki",
-      "lupin",
-      "slime"
-    ]
+    "recommended_level": [41, 41],
+    "monsters": ["curse-eye", "dark-axe-stump", "green-mushroom", "horny-mushroom", "jr-necki", "lupin", "slime"]
   },
   {
     "id": "sleepy-dungeon-iii",
@@ -5796,17 +5101,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040303/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      40,
-      40
-    ],
-    "monsters": [
-      "curse-eye",
-      "dark-stone-golem",
-      "jr-boogie-1",
-      "jr-necki",
-      "lupin"
-    ]
+    "recommended_level": [40, 40],
+    "monsters": ["curse-eye", "dark-stone-golem", "jr-boogie-1", "jr-necki", "lupin"]
   },
   {
     "id": "sleepy-dungeon-iv",
@@ -5837,17 +5133,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040304/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      56,
-      58
-    ],
-    "monsters": [
-      "curse-eye",
-      "dark-stone-golem",
-      "jr-boogie-1",
-      "jr-boogie-2",
-      "jr-necki"
-    ]
+    "recommended_level": [56, 58],
+    "monsters": ["curse-eye", "dark-stone-golem", "jr-boogie-1", "jr-boogie-2", "jr-necki"]
   },
   {
     "id": "sleepy-dungeon-v",
@@ -5874,19 +5161,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040305/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      56,
-      58
-    ],
-    "monsters": [
-      "curse-eye",
-      "dark-stone-golem",
-      "jr-boogie-1",
-      "jr-boogie-2",
-      "jr-necki",
-      "lupin",
-      "slime"
-    ]
+    "recommended_level": [56, 58],
+    "monsters": ["curse-eye", "dark-stone-golem", "jr-boogie-1", "jr-boogie-2", "jr-necki", "lupin", "slime"]
   },
   {
     "id": "sleepywood",
@@ -5974,16 +5250,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/30000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      6
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "snail"
-    ]
+    "recommended_level": [1, 6],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "snail"]
   },
   {
     "id": "snail-garden",
@@ -6004,15 +5272,8 @@
         "kind": "walking"
       }
     ],
-    "recommended_level": [
-      1,
-      4
-    ],
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "snail"
-    ]
+    "recommended_level": [1, 4],
+    "monsters": ["blue-snail", "red-snail", "snail"]
   },
   {
     "id": "snail-hunting-ground-i",
@@ -6038,9 +5299,7 @@
         "direction": "east"
       }
     ],
-    "monsters": [
-      "snail"
-    ]
+    "monsters": ["snail"]
   },
   {
     "id": "snail-hunting-ground-ii",
@@ -6075,10 +5334,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/40001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "snail"
-    ]
+    "monsters": ["blue-snail", "snail"]
   },
   {
     "id": "snail-hunting-ground-iii",
@@ -6109,11 +5365,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/40002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "snail"
-    ]
+    "monsters": ["blue-snail", "red-snail", "snail"]
   },
   {
     "id": "someone-elses-house",
@@ -6139,11 +5391,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100000005/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "fairy-2",
-      "iron-hog",
-      "mushmom"
-    ]
+    "monsters": ["fairy-2", "iron-hog", "mushmom"]
   },
   {
     "id": "southperry",
@@ -6224,10 +5472,7 @@
         "kind": "walking"
       }
     ],
-    "recommended_level": [
-      6,
-      8
-    ],
+    "recommended_level": [6, 8],
     "monsters": []
   },
   {
@@ -6261,17 +5506,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102050000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      4,
-      8
-    ],
-    "monsters": [
-      "blue-snail",
-      "dark-stump",
-      "green-mushroom",
-      "orange-mushroom",
-      "stump"
-    ]
+    "recommended_level": [4, 8],
+    "monsters": ["blue-snail", "dark-stump", "green-mushroom", "orange-mushroom", "stump"]
   },
   {
     "id": "swampy-land-in-a-deep-forest",
@@ -6311,18 +5547,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      27
-    ],
-    "monsters": [
-      "dark-stump",
-      "green-mushroom",
-      "horny-mushroom",
-      "jr-necki",
-      "octopus",
-      "slime"
-    ]
+    "recommended_level": [27, 27],
+    "monsters": ["dark-stump", "green-mushroom", "horny-mushroom", "jr-necki", "octopus", "slime"]
   },
   {
     "id": "the-blue-mushroom-forest",
@@ -6349,16 +5575,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100030001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      19,
-      22
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "blue-snail",
-      "red-snail",
-      "slime"
-    ]
+    "recommended_level": [19, 22],
+    "monsters": ["blue-mushroom", "blue-snail", "red-snail", "slime"]
   },
   {
     "id": "the-breathing-rock",
@@ -6389,16 +5607,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010101/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      19,
-      56
-    ],
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "lupin",
-      "stone-golem"
-    ]
+    "recommended_level": [19, 56],
+    "monsters": ["blue-mushroom", "fairy-4", "lupin", "stone-golem"]
   },
   {
     "id": "the-burnt-land-i",
@@ -6429,14 +5639,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000101/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      25,
-      32
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "fire-boar"
-    ]
+    "recommended_level": [25, 32],
+    "monsters": ["dark-axe-stump", "fire-boar"]
   },
   {
     "id": "the-burnt-land-ii",
@@ -6467,14 +5671,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000110/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      32,
-      42
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "fire-boar"
-    ]
+    "recommended_level": [32, 42],
+    "monsters": ["dark-axe-stump", "fire-boar"]
   },
   {
     "id": "the-burnt-land-iii",
@@ -6505,14 +5703,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000120/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      28,
-      45
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "fire-boar"
-    ]
+    "recommended_level": [28, 45],
+    "monsters": ["dark-axe-stump", "fire-boar"]
   },
   {
     "id": "the-burnt-land-iv",
@@ -6543,15 +5735,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000130/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      28,
-      45
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "fire-boar",
-      "lupin"
-    ]
+    "recommended_level": [28, 45],
+    "monsters": ["dark-axe-stump", "fire-boar", "lupin"]
   },
   {
     "id": "the-burnt-land-v",
@@ -6578,15 +5763,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106000140/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      45,
-      45
-    ],
-    "monsters": [
-      "dark-axe-stump",
-      "fire-boar",
-      "lupin"
-    ]
+    "recommended_level": [45, 45],
+    "monsters": ["dark-axe-stump", "fire-boar", "lupin"]
   },
   {
     "id": "the-cave-of-evil-eye-i",
@@ -6617,14 +5795,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "jr-boogie-2"
-    ]
+    "recommended_level": [27, 35],
+    "monsters": ["evil-eye", "jr-boogie-2"]
   },
   {
     "id": "the-cave-of-evil-eye-ii",
@@ -6655,14 +5827,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "jr-boogie-2"
-    ]
+    "recommended_level": [27, 35],
+    "monsters": ["evil-eye", "jr-boogie-2"]
   },
   {
     "id": "the-cave-of-evil-eye-iii",
@@ -6693,14 +5859,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "jr-boogie-2"
-    ]
+    "recommended_level": [27, 35],
+    "monsters": ["evil-eye", "jr-boogie-2"]
   },
   {
     "id": "the-cave-of-evil-eye-iv",
@@ -6732,14 +5892,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      27,
-      35
-    ],
-    "monsters": [
-      "evil-eye",
-      "jr-boogie-2"
-    ]
+    "recommended_level": [27, 35],
+    "monsters": ["evil-eye", "jr-boogie-2"]
   },
   {
     "id": "the-cursed-sanctuary",
@@ -6767,13 +5921,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090900/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      80,
-      80
-    ],
-    "monsters": [
-      "jr-balrog"
-    ]
+    "recommended_level": [80, 80],
+    "monsters": ["jr-balrog"]
   },
   {
     "id": "the-deep-forest-of-patience-step-1",
@@ -6863,10 +6012,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "super-jr-necki",
-      "super-slime"
-    ]
+    "monsters": ["super-jr-necki", "super-slime"]
   },
   {
     "id": "the-deep-forest-of-patience-step-6",
@@ -6943,11 +6089,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010102/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "fairy-4",
-      "stone-golem"
-    ]
+    "monsters": ["blue-mushroom", "fairy-4", "stone-golem"]
   },
   {
     "id": "the-field-east-of-amherst",
@@ -6972,12 +6114,7 @@
         "kind": "hidden"
       }
     ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "snail"
-    ]
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "snail"]
   },
   {
     "id": "the-field-south-of-ellinia",
@@ -7010,16 +6147,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100050000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      5,
-      14
-    ],
-    "monsters": [
-      "dark-stump",
-      "green-mushroom",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [5, 14],
+    "monsters": ["dark-stump", "green-mushroom", "slime", "stump"]
   },
   {
     "id": "the-field-up-north-of-ellinia",
@@ -7051,11 +6180,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["slime", "snail", "stump"]
   },
   {
     "id": "the-field-west-of-amherst",
@@ -7104,17 +6229,8 @@
         "kind": "walking"
       }
     ],
-    "recommended_level": [
-      1,
-      8
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "shroom",
-      "snail"
-    ]
+    "recommended_level": [1, 8],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "shroom", "snail"]
   },
   {
     "id": "the-forest-east-of-henesys",
@@ -7235,12 +6351,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["axe-stump", "slime", "snail", "stump"]
   },
   {
     "id": "the-forest-of-evil-i",
@@ -7271,14 +6382,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040105/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      41,
-      55
-    ],
-    "monsters": [
-      "malady",
-      "zombie-lupin"
-    ]
+    "recommended_level": [41, 55],
+    "monsters": ["malady", "zombie-lupin"]
   },
   {
     "id": "the-forest-of-evil-ii",
@@ -7305,14 +6410,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040106/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      41,
-      55
-    ],
-    "monsters": [
-      "malady",
-      "zombie-lupin"
-    ]
+    "recommended_level": [41, 55],
+    "monsters": ["malady", "zombie-lupin"]
   },
   {
     "id": "the-forest-of-patience-step-1",
@@ -7387,9 +6486,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "super-jr-necki"
-    ]
+    "monsters": ["super-jr-necki"]
   },
   {
     "id": "the-forest-of-patience-step-5",
@@ -7444,11 +6541,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "green-mushroom",
-      "slime",
-      "snail"
-    ]
+    "monsters": ["green-mushroom", "slime", "snail"]
   },
   {
     "id": "the-forest-south-of-ellinia",
@@ -7496,13 +6589,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "green-mushroom",
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["axe-stump", "green-mushroom", "slime", "snail", "stump"]
   },
   {
     "id": "the-grave-of-mushmom",
@@ -7528,15 +6615,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105070002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      24,
-      50
-    ],
-    "monsters": [
-      "jr-boogie-2",
-      "zombie-mushmom",
-      "zombie-mushroom"
-    ]
+    "recommended_level": [24, 50],
+    "monsters": ["jr-boogie-2", "zombie-mushmom", "zombie-mushroom"]
   },
   {
     "id": "the-hill-east-of-henesys",
@@ -7568,15 +6648,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "pig",
-      "red-snail",
-      "ribbon-pig",
-      "shroom",
-      "slime"
-    ]
+    "monsters": ["blue-snail", "orange-mushroom", "pig", "red-snail", "ribbon-pig", "shroom", "slime"]
   },
   {
     "id": "the-land-of-wild-boar-ii",
@@ -7603,16 +6675,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101030001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      23,
-      25
-    ],
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "wild-boar"
-    ]
+    "recommended_level": [23, 25],
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "wild-boar"]
   },
   {
     "id": "the-pig-beach",
@@ -7639,17 +6703,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104010001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      2,
-      28
-    ],
-    "monsters": [
-      "blue-snail",
-      "iron-hog",
-      "pig",
-      "red-snail",
-      "ribbon-pig"
-    ]
+    "recommended_level": [2, 28],
+    "monsters": ["blue-snail", "iron-hog", "pig", "red-snail", "ribbon-pig"]
   },
   {
     "id": "the-rain-forest-east-of-henesys",
@@ -7681,10 +6736,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100020000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "pig",
-      "ribbon-pig"
-    ]
+    "monsters": ["pig", "ribbon-pig"]
   },
   {
     "id": "the-resting-spot-pig-park",
@@ -7743,10 +6795,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/106010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      19,
-      22
-    ],
+    "recommended_level": [19, 22],
     "monsters": [
       "blue-mushroom",
       "blue-snail",
@@ -7790,16 +6839,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      21,
-      31
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "jr-necki",
-      "ligator",
-      "slime"
-    ]
+    "recommended_level": [21, 31],
+    "monsters": ["horny-mushroom", "jr-necki", "ligator", "slime"]
   },
   {
     "id": "the-swamp-of-despair-ii",
@@ -7832,16 +6873,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      6,
-      31
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "jr-necki",
-      "ligator",
-      "slime"
-    ]
+    "recommended_level": [6, 31],
+    "monsters": ["horny-mushroom", "jr-necki", "ligator", "slime"]
   },
   {
     "id": "the-swamp-of-despair-iii",
@@ -7874,15 +6907,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/107000200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      21,
-      31
-    ],
-    "monsters": [
-      "jr-necki",
-      "ligator",
-      "slime"
-    ]
+    "recommended_level": [21, 31],
+    "monsters": ["jr-necki", "ligator", "slime"]
   },
   {
     "id": "the-tree-that-grew-i",
@@ -7919,11 +6945,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101010100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "dark-stump",
-      "slime",
-      "stump"
-    ]
+    "monsters": ["dark-stump", "slime", "stump"]
   },
   {
     "id": "the-tree-that-grew-ii",
@@ -7955,15 +6977,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101010101/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      6,
-      11
-    ],
-    "monsters": [
-      "dark-stump",
-      "slime",
-      "stump"
-    ]
+    "recommended_level": [6, 11],
+    "monsters": ["dark-stump", "slime", "stump"]
   },
   {
     "id": "the-tree-that-grew-iii",
@@ -7991,15 +7006,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101010102/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      5,
-      14
-    ],
-    "monsters": [
-      "dark-stump",
-      "green-mushroom",
-      "stump"
-    ]
+    "recommended_level": [5, 14],
+    "monsters": ["dark-stump", "green-mushroom", "stump"]
   },
   {
     "id": "the-tree-tunnel-at-the-forest-up-north",
@@ -8058,14 +7066,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      45,
-      50
-    ],
-    "monsters": [
-      "cold-eye",
-      "drake"
-    ]
+    "recommended_level": [45, 50],
+    "monsters": ["cold-eye", "drake"]
   },
   {
     "id": "the-tunnel-that-lost-light-ii",
@@ -8098,15 +7100,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/105090100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      50,
-      60
-    ],
-    "monsters": [
-      "cold-eye",
-      "drake",
-      "wild-kargo"
-    ]
+    "recommended_level": [50, 60],
+    "monsters": ["cold-eye", "drake", "wild-kargo"]
   },
   {
     "id": "thicket-around-the-beach-i",
@@ -8139,17 +7134,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104000200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      4
-    ],
-    "monsters": [
-      "blue-snail",
-      "red-snail",
-      "slime",
-      "snail",
-      "stump"
-    ]
+    "recommended_level": [1, 4],
+    "monsters": ["blue-snail", "red-snail", "slime", "snail", "stump"]
   },
   {
     "id": "thicket-around-the-beach-ii",
@@ -8182,16 +7168,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104000300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      2,
-      4
-    ],
-    "monsters": [
-      "orange-mushroom",
-      "pig",
-      "slime",
-      "snail"
-    ]
+    "recommended_level": [2, 4],
+    "monsters": ["orange-mushroom", "pig", "slime", "snail"]
   },
   {
     "id": "thicket-around-the-beach-iii",
@@ -8224,18 +7202,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/104000400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      2,
-      4
-    ],
-    "monsters": [
-      "blue-snail",
-      "mano",
-      "orange-mushroom",
-      "red-snail",
-      "snail",
-      "stump"
-    ]
+    "recommended_level": [2, 4],
+    "monsters": ["blue-snail", "mano", "orange-mushroom", "red-snail", "snail", "stump"]
   },
   {
     "id": "thiefs-construction-site",
@@ -8256,10 +7224,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/108000400/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-mushroom",
-      "cold-eye"
-    ]
+    "monsters": ["blue-mushroom", "cold-eye"]
   },
   {
     "id": "thieves-hideout",
@@ -8312,16 +7277,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/1020001/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      1,
-      4
-    ],
-    "monsters": [
-      "blue-snail",
-      "orange-mushroom",
-      "red-snail",
-      "snail"
-    ]
+    "recommended_level": [1, 4],
+    "monsters": ["blue-snail", "orange-mushroom", "red-snail", "snail"]
   },
   {
     "id": "transfer-area",
@@ -8356,13 +7313,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/103000102/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      20,
-      20
-    ],
-    "monsters": [
-      "stirge"
-    ]
+    "recommended_level": [20, 20],
+    "monsters": ["stirge"]
   },
   {
     "id": "tree-dungeon-forest-up-north-i",
@@ -8389,14 +7341,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020002/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      6,
-      6
-    ],
-    "monsters": [
-      "horny-mushroom",
-      "slime"
-    ]
+    "recommended_level": [6, 6],
+    "monsters": ["horny-mushroom", "slime"]
   },
   {
     "id": "tree-dungeon-forest-up-north-ii",
@@ -8423,15 +7369,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020003/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      11,
-      11
-    ],
-    "monsters": [
-      "green-mushroom",
-      "horny-mushroom",
-      "slime"
-    ]
+    "recommended_level": [11, 11],
+    "monsters": ["green-mushroom", "horny-mushroom", "slime"]
   },
   {
     "id": "tree-dungeon-forest-up-north-iii",
@@ -8458,15 +7397,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020004/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      12,
-      29
-    ],
-    "monsters": [
-      "green-mushroom",
-      "horny-mushroom",
-      "slime"
-    ]
+    "recommended_level": [12, 29],
+    "monsters": ["green-mushroom", "horny-mushroom", "slime"]
   },
   {
     "id": "tree-dungeon-forest-up-north-iv",
@@ -8493,14 +7425,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020005/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      14,
-      29
-    ],
-    "monsters": [
-      "green-mushroom",
-      "slime"
-    ]
+    "recommended_level": [14, 29],
+    "monsters": ["green-mushroom", "slime"]
   },
   {
     "id": "tree-dungeon-forest-up-north-ix",
@@ -8527,13 +7453,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020010/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      33,
-      33
-    ],
-    "monsters": [
-      "curse-eye"
-    ]
+    "recommended_level": [33, 33],
+    "monsters": ["curse-eye"]
   },
   {
     "id": "tree-dungeon-forest-up-north-v",
@@ -8560,15 +7481,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020006/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      15,
-      15
-    ],
-    "monsters": [
-      "green-mushroom",
-      "horny-mushroom",
-      "slime"
-    ]
+    "recommended_level": [15, 15],
+    "monsters": ["green-mushroom", "horny-mushroom", "slime"]
   },
   {
     "id": "tree-dungeon-forest-up-north-vi",
@@ -8595,14 +7509,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020007/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      17,
-      17
-    ],
-    "monsters": [
-      "curse-eye",
-      "fairy-3"
-    ]
+    "recommended_level": [17, 17],
+    "monsters": ["curse-eye", "fairy-3"]
   },
   {
     "id": "tree-dungeon-forest-up-north-vii",
@@ -8629,15 +7537,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/101020008/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      22,
-      22
-    ],
-    "monsters": [
-      "cold-eye",
-      "curse-eye",
-      "fairy-3"
-    ]
+    "recommended_level": [22, 22],
+    "monsters": ["cold-eye", "curse-eye", "fairy-3"]
   },
   {
     "id": "tree-dungeon-forest-up-north-viii",
@@ -8657,9 +7558,7 @@
         "kind": "walking"
       }
     ],
-    "monsters": [
-      "curse-eye"
-    ]
+    "monsters": ["curse-eye"]
   },
   {
     "id": "tree-dungeon-monkey-forest-i",
@@ -8686,14 +7585,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040102/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      37,
-      37
-    ],
-    "monsters": [
-      "curse-eye",
-      "zombie-lupin"
-    ]
+    "recommended_level": [37, 37],
+    "monsters": ["curse-eye", "zombie-lupin"]
   },
   {
     "id": "tree-dungeon-monkey-forest-ii",
@@ -8720,14 +7613,8 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/100040104/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "recommended_level": [
-      41,
-      41
-    ],
-    "monsters": [
-      "curse-eye",
-      "zombie-lupin"
-    ]
+    "recommended_level": [41, 41],
+    "monsters": ["curse-eye", "zombie-lupin"]
   },
   {
     "id": "truth-booth",
@@ -8768,9 +7655,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/900000000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "super-ribbon-pig"
-    ]
+    "monsters": ["super-ribbon-pig"]
   },
   {
     "id": "victoria-road",
@@ -8826,10 +7711,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/108000300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "fire-boar",
-      "lupin"
-    ]
+    "monsters": ["fire-boar", "lupin"]
   },
   {
     "id": "warriors-sanctuary",
@@ -8875,14 +7757,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102030000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "dark-stump",
-      "green-mushroom",
-      "red-snail",
-      "snail",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "dark-stump", "green-mushroom", "red-snail", "snail", "stump"]
   },
   {
     "id": "west-rocky-mountain-i",
@@ -8918,11 +7793,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102020000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "red-snail",
-      "stump"
-    ]
+    "monsters": ["axe-stump", "red-snail", "stump"]
   },
   {
     "id": "west-rocky-mountain-ii",
@@ -8952,12 +7823,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102020100/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "dark-stump",
-      "red-snail",
-      "stump"
-    ]
+    "monsters": ["axe-stump", "dark-stump", "red-snail", "stump"]
   },
   {
     "id": "west-rocky-mountain-iii",
@@ -8987,14 +7853,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102020200/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "dark-stump",
-      "green-mushroom",
-      "red-snail",
-      "stump"
-    ]
+    "monsters": ["axe-stump", "dark-axe-stump", "dark-stump", "green-mushroom", "red-snail", "stump"]
   },
   {
     "id": "west-rocky-mountain-iv",
@@ -9020,12 +7879,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102020300/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "axe-stump",
-      "dark-axe-stump",
-      "lupin",
-      "wild-boar"
-    ]
+    "monsters": ["axe-stump", "dark-axe-stump", "lupin", "wild-boar"]
   },
   {
     "id": "west-street-corner-of-perion",
@@ -9057,12 +7911,7 @@
       "source_url": "https://maplestory.io/api/GMS/83/map/102010000/minimap",
       "retrieved": "2026-10-14T00:00:00.000Z"
     },
-    "monsters": [
-      "blue-snail",
-      "dark-stump",
-      "green-mushroom",
-      "stump"
-    ]
+    "monsters": ["blue-snail", "dark-stump", "green-mushroom", "stump"]
   },
   {
     "id": "white-map",
@@ -9111,9 +7960,430 @@
         "direction": "west"
       }
     ],
-    "monsters": [
-      "cold-eye",
-      "wild-kargo"
-    ]
+    "monsters": ["cold-eye", "wild-kargo"]
+  },
+
+  {
+    "id": "forgotten-hollow",
+    "name": "Forgotten Hollow",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "town",
+    "exits": [
+      { "to": "cave-fairy-sanctuary", "kind": "walking" },
+      { "to": "cave-fairy-store", "kind": "walking" },
+      { "to": "the-faded-threshold", "kind": "walking" },
+      { "to": "primeval-forest-i", "kind": "walking" },
+      { "to": "the-end-of-fleeting-light", "kind": "walking" }
+    ],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "cave-fairy-sanctuary",
+    "name": "Cave Fairy Sanctuary",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "town",
+    "exits": [{ "to": "forgotten-hollow", "kind": "walking" }],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "cave-fairy-store",
+    "name": "Cave Fairy Store",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "town",
+    "exits": [{ "to": "forgotten-hollow", "kind": "walking" }],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "the-faded-threshold",
+    "name": "The Faded Threshold",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "town",
+    "exits": [{ "to": "forgotten-hollow", "kind": "walking" }],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "bygone-days",
+    "name": "Bygone Days",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "town",
+    "exits": [{ "to": "lingering-regret", "kind": "walking" }],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "forgotten-entrance-iii",
+    "name": "Forgotten Entrance III",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "the-tree-tunnel-at-the-forest-up-north", "kind": "walking" },
+      { "to": "forgotten-entrance-ii", "kind": "walking" }
+    ],
+    "recommended_level": [39, 43],
+    "monsters": ["Curse Eye", "Glowshroom", "Raffle"]
+  },
+  {
+    "id": "forgotten-entrance-ii",
+    "name": "Forgotten Entrance II",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forgotten-entrance-iii", "kind": "walking" },
+      { "to": "forgotten-entrance-i", "kind": "walking" }
+    ],
+    "recommended_level": [39, 44],
+    "monsters": ["Glowshroom", "Raffle"]
+  },
+  {
+    "id": "forgotten-entrance-i",
+    "name": "Forgotten Entrance I",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forgotten-entrance-ii", "kind": "walking" },
+      { "to": "primeval-forest-iii", "kind": "walking" }
+    ],
+    "recommended_level": [39, 45],
+    "monsters": ["Glowshroom", "Raffle", "Aqumander"]
+  },
+  {
+    "id": "primeval-forest-iii",
+    "name": "Primeval Forest III",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forgotten-entrance-i", "kind": "walking" },
+      { "to": "primeval-forest-ii", "kind": "walking" },
+      { "to": "the-valley-of-death", "kind": "walking" }
+    ],
+    "recommended_level": [40, 45],
+    "monsters": ["Raffle", "Aqumander"]
+  },
+  {
+    "id": "primeval-forest-ii",
+    "name": "Primeval Forest II",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "primeval-forest-iii", "kind": "walking" },
+      { "to": "primeval-forest-i", "kind": "walking" },
+      { "to": "hanging-gardens-of-rot", "kind": "walking" }
+    ],
+    "recommended_level": [42, 47],
+    "monsters": ["Golden Stirge", "Aqumander", "Echopus"]
+  },
+  {
+    "id": "primeval-forest-i",
+    "name": "Primeval Forest I",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "primeval-forest-ii", "kind": "walking" },
+      { "to": "forgotten-hollow", "kind": "walking" }
+    ],
+    "recommended_level": [39, 47],
+    "monsters": ["Glowshroom", "Aqumander", "Echopus"]
+  },
+  {
+    "id": "the-valley-of-death",
+    "name": "The Valley of Death",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hidden",
+    "exits": [{ "to": "primeval-forest-iii", "kind": "walking" }],
+    "recommended_level": [42, 49],
+    "monsters": ["Zombie Mushroom", "Jr. Boogie", "Zombie Lupin", "Rafflesia"]
+  },
+  {
+    "id": "hanging-gardens-of-rot",
+    "name": "Hanging Gardens of Rot",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hidden",
+    "exits": [
+      { "to": "primeval-forest-ii", "kind": "walking" },
+      { "to": "forgotten-dungeon-tunnel", "kind": "walking" }
+    ],
+    "recommended_level": [40, 49],
+    "monsters": ["Glowshroom", "Aqumander", "Rafflesia"]
+  },
+  {
+    "id": "forgotten-dungeon-tunnel",
+    "name": "Forgotten Dungeon Tunnel",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "sleepy-dungeon-v", "kind": "walking" },
+      { "to": "hanging-gardens-of-rot", "kind": "walking" },
+      { "to": "the-faded-canopy", "kind": "walking" }
+    ],
+    "recommended_level": [39, 44],
+    "monsters": ["Glowshroom", "Raffle"]
+  },
+  {
+    "id": "the-faded-canopy",
+    "name": "The Faded Canopy",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forgotten-dungeon-tunnel", "kind": "walking" },
+      { "to": "the-end-of-fleeting-light", "kind": "walking" }
+    ],
+    "recommended_level": [40, 47],
+    "monsters": ["Glowshroom", "Raffle", "Echopus"]
+  },
+  {
+    "id": "the-end-of-fleeting-light",
+    "name": "The End of Fleeting Light",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forgotten-hollow", "kind": "walking" },
+      { "to": "the-faded-canopy", "kind": "walking" },
+      { "to": "forbidden-entrance", "kind": "walking" }
+    ],
+    "recommended_level": [42, 52],
+    "monsters": ["Glowshroom", "Aqumander", "Rafflesia", "Duskmander"]
+  },
+  {
+    "id": "forbidden-entrance",
+    "name": "Forbidden Entrance",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "the-end-of-fleeting-light", "kind": "walking" },
+      { "to": "perilous-descent-i", "kind": "walking" }
+    ],
+    "recommended_level": [45, 52],
+    "monsters": ["Echopus", "Duskmander"]
+  },
+  {
+    "id": "perilous-descent-i",
+    "name": "Perilous Descent I",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "forbidden-entrance", "kind": "walking" },
+      { "to": "perilous-descent-ii", "kind": "walking" }
+    ],
+    "recommended_level": [45, 49],
+    "monsters": ["Zombie Mushroom", "Jr. Boogie", "Echopus"]
+  },
+  {
+    "id": "perilous-descent-ii",
+    "name": "Perilous Descent II",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "perilous-descent-i", "kind": "walking" },
+      { "to": "perilous-descent-iii", "kind": "walking" }
+    ],
+    "recommended_level": [45, 52],
+    "monsters": ["Zombie Mushroom", "Jr. Boogie", "Echopus", "Duskmander"]
+  },
+  {
+    "id": "perilous-descent-iii",
+    "name": "Perilous Descent III",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "perilous-descent-ii", "kind": "walking" },
+      { "to": "decayed-tunnel-i", "kind": "walking" }
+    ],
+    "recommended_level": [45, 52],
+    "monsters": ["Echopus", "Duskmander"]
+  },
+  {
+    "id": "decayed-tunnel-i",
+    "name": "Decayed Tunnel I",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "perilous-descent-iii", "kind": "walking" },
+      { "to": "decayed-tunnel-ii", "kind": "walking" },
+      { "to": "someone-elses-grave", "kind": "walking" }
+    ],
+    "recommended_level": [45, 52],
+    "monsters": ["Evil Eye", "Duskmander"]
+  },
+  {
+    "id": "someone-elses-grave",
+    "name": "Someone Else's Grave",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hidden",
+    "exits": [
+      { "to": "decayed-tunnel-i", "kind": "walking" },
+      { "to": "rotten-house", "kind": "walking" }
+    ],
+    "recommended_level": [55, 62],
+    "monsters": ["Zombie Mushroom", "Fairy", "Rotten Mushroom", "Rotten Mushmom"]
+  },
+  {
+    "id": "rotten-house",
+    "name": "Rotten House",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hidden",
+    "exits": [{ "to": "someone-elses-grave", "kind": "walking" }],
+    "recommended_level": null,
+    "monsters": []
+  },
+  {
+    "id": "decayed-tunnel-ii",
+    "name": "Decayed Tunnel II",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "decayed-tunnel-i", "kind": "walking" },
+      { "to": "decayed-tunnel-iii", "kind": "walking" }
+    ],
+    "recommended_level": [42, 49],
+    "monsters": ["Jr. Boogie", "Zombie Lupin", "Golden Stirge", "Rafflesia"]
+  },
+  {
+    "id": "decayed-tunnel-iii",
+    "name": "Decayed Tunnel III",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "decayed-tunnel-ii", "kind": "walking" },
+      { "to": "lingering-regret", "kind": "walking" }
+    ],
+    "recommended_level": [45, 56],
+    "monsters": ["Golden Stirge", "Rafflesia", "Myewood"]
+  },
+  {
+    "id": "lingering-regret",
+    "name": "Lingering Regret",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "decayed-tunnel-iii", "kind": "walking" },
+      { "to": "bygone-days", "kind": "walking" },
+      { "to": "precipice-of-darkness", "kind": "walking" }
+    ],
+    "recommended_level": [48, 56],
+    "monsters": ["Fairy", "Echopus", "Myewood"]
+  },
+  {
+    "id": "precipice-of-darkness",
+    "name": "Precipice of Darkness",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "lingering-regret", "kind": "walking" },
+      { "to": "another-sanctuary", "kind": "walking" }
+    ],
+    "recommended_level": [52, 60],
+    "monsters": ["Rotten Mushroom", "Sporewood"]
+  },
+  {
+    "id": "another-sanctuary",
+    "name": "Another Sanctuary",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [
+      { "to": "precipice-of-darkness", "kind": "walking" },
+      { "to": "dilapidated-tomb", "kind": "walking" }
+    ],
+    "recommended_level": [54, 61],
+    "monsters": ["Fairy", "Rotten Mushroom", "Sporewood"]
+  },
+  {
+    "id": "dilapidated-tomb",
+    "name": "Dilapidated Tomb",
+    "verified": { "status": "unverified" },
+    "changes": [],
+    "region": "Victoria Island",
+    "town": "Forgotten Hollow",
+    "kind": "hunting",
+    "exits": [{ "to": "another-sanctuary", "kind": "walking" }],
+    "recommended_level": [54, 61],
+    "monsters": ["Fairy", "Rotten Mushroom", "Sporewood"]
   }
 ]
